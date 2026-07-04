@@ -6,4 +6,4 @@
 
 ---
 
-[CARRD](https://scabsmyow.carrd.co/) & [PRNS.CC](https://pronouns.cc/@owmyscabs)!
+༷　  ݂ ۫　[**CARRD**](https://scabsmyow.carrd.co/) & [**PRNS.CC**](https://pronouns.cc/@owmyscabs) for more information about me!　꒱ 
